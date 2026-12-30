@@ -1,0 +1,6 @@
+{
+  "name": "Bank Statement AI Analyzer",
+  "description": "Convert your bank statements into structured transaction data using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
